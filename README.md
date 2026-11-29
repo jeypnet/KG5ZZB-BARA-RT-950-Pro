@@ -1,0 +1,69 @@
+# BARA for the Radtel RT-950 Pro (beta)
+
+BARA is new firmware for the Radtel RT-950 Pro handheld radio, plus **BARA App (beta)**, a desktop app for Mac and Windows that works with it over the radio's USB programming cable.
+
+BARA is created by Juan Pablo Pacheco, KG5ZZB.
+
+> **Use BARA at your own risk.** BARA is experimental firmware and software, provided as is, with no warranty. Installing it or changing your radio is your own decision and responsibility.
+
+## Download
+
+Get the files from the [latest release](../../releases/latest):
+
+| File | What it is |
+|---|---|
+| `BARA-App-1.7.5-beta-Mac.zip` | BARA App for macOS (Apple silicon). Signed and notarized by Apple. |
+| `BARA-App-1.7.5-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
+| `rt950-bara-1.6.25.btf` | BARA firmware 1.6.25 for the radio. |
+| `SHA256SUMS.txt` | Checksums for all files. |
+
+## What BARA App does
+
+- **Analyzer:** a live spectrum and waterfall of the band you choose: Airband, 2 m, 70 cm, Marine, Weather, CB, FM Radio, or your own range. Click a signal and the radio tunes to it and plays it on its own speaker.
+  - **Seek and Scan:** move between active signals inside the band.
+  - **Bandwidth presets:** FM voice wide or narrow, Airband AM, CB AM, Data/APRS, or Auto.
+  - **Waterfall:** Floor and Strength controls.
+- **FM broadcast, AM broadcast and shortwave** play on the radio's own receivers. Click a broadcast station and the app hands it to the radio's FM Radio screen; buttons open the radio's AM Radio and HF screens.
+- **Chat:** send and receive APRS messages through your radio.
+- **FT8:** see the radio's FT8/FT4 decodes; your computer decodes as well.
+- **Memories:** read, edit and write your channels and zone names.
+- **Firmware:**
+  - Back up your radio.
+  - Install BARA firmware.
+  - Go back to Radtel's software.
+  - Check for updates.
+
+## What it doesn't do
+
+- **The app plays no radio audio on the computer.** All listening is on the radio's speaker.
+- **The Analyzer is not an SDR.** It sweeps one frequency at a time with the radio's receiver, so very short transmissions can be missed between sweeps.
+- **The Analyzer covers about 18-470 MHz, in FM and AM.** For AM broadcast and shortwave, use the radio's own AM Radio and HF screens.
+- **Transmit is off by default.**
+
+## Before you start: the Radtel file (your way back)
+
+Your radio came with Radtel's own software inside, and Radtel publishes it as a file, for example `RT_950Pro_ICON_V0.30_261117.BTF`. Installing that file puts the radio back exactly as it came from the factory.
+
+BARA App won't install BARA until you've chosen that file, so you always have a way back. Get it from Radtel or your dealer. This project does not share Radtel's file.
+
+## Install
+
+1. Download BARA App for your computer.
+   - **Mac:** unzip it and move **BARA App** to Applications.
+   - **Windows:** unzip it and run **BARA App.exe**. Windows may show a SmartScreen warning because the app is new: choose **More info → Run anyway**. Windows 11 already has the Edge WebView2 runtime the app needs; on older PCs, install it from Microsoft.
+2. Connect the radio's USB programming cable and turn the radio on.
+3. Open BARA App. When it asks, click **Back up now**. This saves your radio's calibration, settings, channels and zone names to your computer. Nothing on the radio is changed.
+4. Open the **Firmware** tab and click **Choose stock file…** to pick the Radtel file.
+5. Click **Upgrade firmware…**, choose `rt950-bara-1.6.25.btf`, check the name and version, then click **Install on the radio**.
+   - Don't unplug the cable or switch the radio off while it installs.
+   - If the install is interrupted, the radio stays in update mode and you can simply install again.
+6. To go back to Radtel's software at any time, install the Radtel file the same way.
+
+## Reporting problems
+
+Open an [issue](../../issues) and include:
+
+- what you did and what happened;
+- the app and firmware versions, shown on the Firmware tab;
+- your computer and system version;
+- a screenshot, if you can.
