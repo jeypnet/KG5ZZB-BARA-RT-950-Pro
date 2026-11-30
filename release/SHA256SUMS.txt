@@ -1,0 +1,4 @@
+874e101e4f6c5ed33cab6f22edca493393ff7cb1dfb95c61cce25d289142389b  BARA-App-1.7.6-beta-Mac.zip
+0354edce123f6a5d29a88557ad7b3fe6fae1ba061213e207915e0617cb77447c  BARA-App-1.7.6-beta-Windows.zip
+e887fe3c74ad8de8cf614594a6b5a9a08ac25d0cac3d72af472e1e4beee26551  rt950-bara-1.6.25.btf
+a96fa10fdc508a52980ef3baa44dbe50c0ec561b455095bd90143d7814e23abe  rt950-bara-1.6.27.btf
