@@ -6,14 +6,18 @@ BARA is created by Juan Pablo Pacheco, KG5ZZB.
 
 > **Use BARA at your own risk.** BARA is experimental firmware and software, provided as is, with no warranty. Installing it or changing your radio is your own decision and responsibility.
 
+> **Radtel RT-950 Pro only.** BARA does not run on the RT-950 (non-Pro) or any other model, and installing it there can leave the radio unable to start. BARA App asks you to confirm the model before every install.
+
+BARA App speaks **English, Español, 日本語 and 中文**: pick a language in the top bar.
+
 ## Download
 
 Get the files from the [latest release](../../releases/latest):
 
 | File | What it is |
 |---|---|
-| `BARA-App-1.7.5-beta-Mac.zip` | BARA App for macOS (Apple silicon). Signed and notarized by Apple. |
-| `BARA-App-1.7.5-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
+| `BARA-App-1.7.6-beta-Mac.zip` | BARA App for macOS (Apple silicon). Signed and notarized by Apple. |
+| `BARA-App-1.7.6-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
 | `rt950-bara-1.6.25.btf` | BARA firmware 1.6.25 for the radio. |
 | `SHA256SUMS.txt` | Checksums for all files. |
 
@@ -44,7 +48,9 @@ Get the files from the [latest release](../../releases/latest):
 
 Your radio came with Radtel's own software inside, and Radtel publishes it as a file, for example `RT_950Pro_ICON_V0.30_261117.BTF`. Installing that file puts the radio back exactly as it came from the factory.
 
-BARA App won't install BARA until you've chosen that file, so you always have a way back. Get it from Radtel or your dealer. This project does not share Radtel's file.
+Why BARA asks for it: the radio's program can't be copied off the radio over the cable. Once BARA is installed, Radtel's own file is the only way back. So BARA App won't install BARA until you've chosen that file, and it keeps a copy. This project can't share Radtel's file, because it is Radtel's software.
+
+**How to get it:** in BARA App's **Firmware** tab, click **Get the stock file from Radtel**. It opens Radtel's download page ([radtels.com/pages/software-download](https://www.radtels.com/pages/software-download)). Download the **RT-950 Pro** firmware (not the RT-950), unzip it, and you have a file ending in `.BTF`.
 
 ## Install
 
@@ -54,7 +60,7 @@ BARA App won't install BARA until you've chosen that file, so you always have a 
 2. Connect the radio's USB programming cable and turn the radio on.
 3. Open BARA App. When it asks, click **Back up now**. This saves your radio's calibration, settings, channels and zone names to your computer. Nothing on the radio is changed.
 4. Open the **Firmware** tab and click **Choose stock file…** to pick the Radtel file.
-5. Click **Upgrade firmware…**, choose `rt950-bara-1.6.25.btf`, check the name and version, then click **Install on the radio**.
+5. Click **Upgrade firmware…**, choose `rt950-bara-1.6.25.btf`, check the name and version, tick **My radio is a Radtel RT-950 Pro**, then click **Install on the radio**.
    - Don't unplug the cable or switch the radio off while it installs.
    - If the install is interrupted, the radio stays in update mode and you can simply install again.
 6. To go back to Radtel's software at any time, install the Radtel file the same way.
