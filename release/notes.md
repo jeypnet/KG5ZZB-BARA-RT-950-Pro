@@ -9,12 +9,17 @@ Read the [install guide](https://github.com/jeypnet/KG5ZZB-BARA-RT-950-Pro#insta
 ### Downloads
 - **Mac** (Apple silicon, signed and notarized): `BARA-App-1.7.6-beta-Mac.zip`
 - **Windows 10/11** (64-bit): `BARA-App-1.7.6-beta-Windows.zip`. Windows may show a SmartScreen warning; choose **More info → Run anyway**.
-- **Radio firmware:** `rt950-bara-1.6.27.btf` (English, with Español in MENU › Setting › Language). Install it from BARA App's **Firmware** tab.
+- **Radio firmware 1.6.27**, one file per radio language. Install it from BARA App's **Firmware** tab:
+  - English: `rt950-bara-1.6.27-en.btf`
+  - Español (with English too, in MENU › Setting › Language): `rt950-bara-1.6.27-es.btf`
+  - 中文: `rt950-bara-1.6.27-zh.btf`
+  - 日本語: `rt950-bara-1.6.27-ja.btf`
+  - `rt950-bara-1.6.27.btf` is the first 1.6.27 file (English + Español). It still works.
 - **Checksums:** `SHA256SUMS.txt`
 
 ### New in firmware 1.6.27
 - **Voice TX is on by default**, over the same frequency coverage as Radtel's own firmware (18–64, 137–175, 200–275 and 350–550 MHz). A radio upgraded from an older BARA comes up with Voice TX on once; after that your own choice in MENU › Radio › Voice TX is kept.
-- **Español** on the radio's screen: MENU › Setting › Language.
+- **The radio's screen in your language:** English, Español, 中文 or 日本語, one firmware file each. Frequencies, callsigns, units and mode names stay as they are.
 - Power never goes above the radio's factory level. APRS beacons stay off until you set them up.
 
 ### New in BARA App 1.7.6
