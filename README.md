@@ -16,8 +16,8 @@ Get the files from the [latest release](../../releases/latest):
 
 | File | What it is |
 |---|---|
-| `BARA-App-1.7.6-beta-Mac.zip` | BARA App for macOS (Apple silicon). Signed and notarized by Apple. |
-| `BARA-App-1.7.6-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
+| `BARA-App-1.7.7-beta-Mac.zip` | BARA App for macOS (Apple silicon). Signed and notarized by Apple. |
+| `BARA-App-1.7.7-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
 | `rt950-bara-1.6.28-en.btf`, `-es`, `-zh`, `-ja` | BARA firmware 1.6.28 for the radio, one file per screen language (English, Español, 中文, 日本語). Voice TX is on, over Radtel's own frequency coverage. |
 | `SHA256SUMS.txt` | Checksums for all files. |
 
@@ -50,7 +50,7 @@ Your radio came with Radtel's own software inside, and Radtel publishes it as a 
 
 Why BARA asks for it: the radio's program can't be copied off the radio over the cable. Once BARA is installed, Radtel's own file is the only way back. So BARA App won't install BARA until you've chosen that file, and it keeps a copy. This project can't share Radtel's file, because it is Radtel's software.
 
-**How to get it:** in BARA App's **Firmware** tab, click **Get the stock file from Radtel**. It opens Radtel's download page ([radtels.com/pages/software-download](https://www.radtels.com/pages/software-download)). Download the **RT-950 Pro** firmware (not the RT-950), unzip it, and you have a file ending in `.BTF`.
+**How to get it:** in BARA App's **Firmware** tab, click **Get Radtel's original file**. It opens Radtel's download page ([radtels.com/pages/software-download](https://www.radtels.com/pages/software-download)). Download the **RT-950 Pro** firmware (not the RT-950), unzip it, and you have a file ending in `.BTF`.
 
 ## Install
 
@@ -58,9 +58,9 @@ Why BARA asks for it: the radio's program can't be copied off the radio over the
    - **Mac:** unzip it and move **BARA App** to Applications.
    - **Windows:** unzip it and run **BARA App.exe**. Windows may show a SmartScreen warning because the app is new: choose **More info → Run anyway**. Windows 11 already has the Edge WebView2 runtime the app needs; on older PCs, install it from Microsoft.
 2. Connect the radio's USB programming cable and turn the radio on.
-3. Open BARA App. When it asks, click **Back up now**. This saves your radio's calibration, settings, channels and zone names to your computer. Nothing on the radio is changed.
-4. Open the **Firmware** tab and click **Choose stock file…** to pick the Radtel file.
-5. Click **Upgrade firmware…**, choose the BARA file for your language (for example `rt950-bara-1.6.28-en.btf`), check the name and version, tick **My radio is a Radtel RT-950 Pro**, then click **Install on the radio**.
+3. Open BARA App and go to the **Firmware** tab. In step **1**, click **Back up my radio**. This saves your radio's calibration, settings, channels and zone names to your computer. Nothing on the radio is changed.
+4. In step **2**, click **Choose Radtel file** and pick the Radtel `.BTF` file.
+5. In step **3**, click **Install BARA**, choose the BARA file for your language (for example `rt950-bara-1.6.28-en.btf`), check the name and version, tick **My radio is a Radtel RT-950 Pro**, then click **Install on the radio**.
    - Don't unplug the cable or switch the radio off while it installs.
    - If the install is interrupted, the radio stays in update mode and you can simply install again.
 6. To go back to Radtel's software at any time, install the Radtel file the same way.
