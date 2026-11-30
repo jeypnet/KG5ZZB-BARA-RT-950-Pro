@@ -16,8 +16,10 @@ Get the files from the [latest release](../../releases/latest):
 
 | File | What it is |
 |---|---|
-| `BARA-App-1.7.7-beta-Mac.zip` | BARA App for macOS (Apple silicon). Signed and notarized by Apple. |
+| `BARA-App-1.7.7-beta-Mac.zip` | BARA App for Macs with Apple silicon (M1 and newer). Signed and notarized by Apple. |
+| `BARA-App-1.7.7-beta-Mac-Intel.zip` | BARA App for Macs with an Intel processor. Signed and notarized by Apple. |
 | `BARA-App-1.7.7-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
+| `BARA-App-1.7.7-beta-Linux-x86_64.tar.gz` | BARA App for 64-bit Linux (Ubuntu 22.04 / Mint 21 / Debian 12 / Fedora 36 or newer). See `README-LINUX.txt` inside. |
 | `rt950-bara-1.6.28-en.btf`, `-es`, `-zh`, `-ja` | BARA firmware 1.6.28 for the radio, one file per screen language (English, Español, 中文, 日本語). Voice TX is on, over Radtel's own frequency coverage. |
 | `SHA256SUMS.txt` | Checksums for all files. |
 
@@ -56,6 +58,7 @@ Why BARA asks for it: the radio's program can't be copied off the radio over the
 
 1. Download BARA App for your computer.
    - **Mac:** unzip it and move **BARA App** to Applications.
+   - **Linux:** unpack it and run `./bara-app`. Follow `README-LINUX.txt` once to allow access to the radio's serial port.
    - **Windows:** unzip it and run **BARA App.exe**. Windows may show a SmartScreen warning because the app is new: choose **More info → Run anyway**. Windows 11 already has the Edge WebView2 runtime the app needs; on older PCs, install it from Microsoft.
 2. Connect the radio's USB programming cable and turn the radio on.
 3. Open BARA App and go to the **Firmware** tab. In step **1**, click **Back up my radio**. This saves your radio's calibration, settings, channels and zone names to your computer. Nothing on the radio is changed.

@@ -1,4 +1,4 @@
-**BARA App (beta) 1.7.7** for Mac and Windows, plus **BARA firmware 1.6.28** for the **Radtel RT-950 Pro only**.
+**BARA App (beta) 1.7.7** for Mac (Apple silicon and Intel), Windows and Linux, plus **BARA firmware 1.6.28** for the **Radtel RT-950 Pro only**.
 
 > **Use BARA at your own risk.** BARA is experimental firmware and software, provided as is, with no warranty.
 
@@ -7,8 +7,10 @@
 Read the [install guide](https://github.com/jeypnet/KG5ZZB-BARA-RT-950-Pro#install) first. **Back up your radio, and keep Radtel's original firmware file as your way back.**
 
 ### Downloads
-- **Mac** (Apple silicon, signed and notarized): `BARA-App-1.7.7-beta-Mac.zip`
+- **Mac with Apple silicon** (M1 and newer), signed and notarized: `BARA-App-1.7.7-beta-Mac.zip`
+- **Mac with Intel**, signed and notarized: `BARA-App-1.7.7-beta-Mac-Intel.zip`
 - **Windows 10/11** (64-bit): `BARA-App-1.7.7-beta-Windows.zip`. Windows may show a SmartScreen warning; choose **More info → Run anyway**.
+- **Linux** (64-bit x86, Ubuntu 22.04 / Mint 21 / Debian 12 / Fedora 36 or newer): `BARA-App-1.7.7-beta-Linux-x86_64.tar.gz`. Unpack it and run `./bara-app`; read `README-LINUX.txt` inside for the one-time serial port setup.
 - **Radio firmware 1.6.28**, one file per radio language. Install it from BARA App's **Firmware** tab:
   - English: `rt950-bara-1.6.28-en.btf`
   - Español (with English too, in MENU › Setting › Language): `rt950-bara-1.6.28-es.btf`
