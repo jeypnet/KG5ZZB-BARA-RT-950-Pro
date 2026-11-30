@@ -1,4 +1,4 @@
-**BARA App (beta) 1.7.6** for Mac and Windows, plus **BARA firmware 1.6.27** for the **Radtel RT-950 Pro only**.
+**BARA App (beta) 1.7.6** for Mac and Windows, plus **BARA firmware 1.6.28** for the **Radtel RT-950 Pro only**.
 
 > **Use BARA at your own risk.** BARA is experimental firmware and software, provided as is, with no warranty.
 
@@ -9,15 +9,21 @@ Read the [install guide](https://github.com/jeypnet/KG5ZZB-BARA-RT-950-Pro#insta
 ### Downloads
 - **Mac** (Apple silicon, signed and notarized): `BARA-App-1.7.6-beta-Mac.zip`
 - **Windows 10/11** (64-bit): `BARA-App-1.7.6-beta-Windows.zip`. Windows may show a SmartScreen warning; choose **More info → Run anyway**.
-- **Radio firmware 1.6.27**, one file per radio language. Install it from BARA App's **Firmware** tab:
-  - English: `rt950-bara-1.6.27-en.btf`
-  - Español (with English too, in MENU › Setting › Language): `rt950-bara-1.6.27-es.btf`
-  - 中文: `rt950-bara-1.6.27-zh.btf`
-  - 日本語: `rt950-bara-1.6.27-ja.btf`
-  - `rt950-bara-1.6.27.btf` is the first 1.6.27 file (English + Español). It still works.
+- **Radio firmware 1.6.28**, one file per radio language. Install it from BARA App's **Firmware** tab:
+  - English: `rt950-bara-1.6.28-en.btf`
+  - Español (with English too, in MENU › Setting › Language): `rt950-bara-1.6.28-es.btf`
+  - 中文: `rt950-bara-1.6.28-zh.btf`
+  - 日本語: `rt950-bara-1.6.28-ja.btf`
 - **Checksums:** `SHA256SUMS.txt`
 
-### New in firmware 1.6.27
+### New in firmware 1.6.28
+- **PTT transmits from any screen**, like Radtel's own firmware: the radio closes what is open, goes back to your channel and talks on the same press.
+- **TX power like the stock radio:** each channel transmits at its own power; the VFO starts at High.
+- **Lower side key:** tap to change TX power Low → Mid → High (saved to the channel); hold for FM Radio. Upper side key: hold for Monitor. Both can be changed in MENU › User Key.
+- Channels saved from the VFO allow TX.
+- Outside the radio's TX range the screen says so plainly, e.g. "TX not allowed on 118.000 MHz".
+
+### Firmware 1.6.27
 - **Voice TX is on by default**, over the same frequency coverage as Radtel's own firmware (18–64, 137–175, 200–275 and 350–550 MHz). A radio upgraded from an older BARA comes up with Voice TX on once; after that your own choice in MENU › Radio › Voice TX is kept.
 - **The radio's screen in your language:** English, Español, 中文 or 日本語, one firmware file each. Frequencies, callsigns, units and mode names stay as they are.
 - Power never goes above the radio's factory level. APRS beacons stay off until you set them up.
