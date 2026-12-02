@@ -1,4 +1,4 @@
-**BARA App (beta) 1.7.7** for Mac (Apple silicon and Intel), Windows and Linux, plus **BARA firmware 1.6.28** for the **Radtel RT-950 Pro only**.
+**BARA App (beta) 1.7.9** for Mac (Apple silicon and Intel), Windows and Linux, plus **BARA firmware 1.6.31** for the **Radtel RT-950 Pro only**.
 
 > **Use BARA at your own risk.** BARA is experimental firmware and software, provided as is, with no warranty.
 
@@ -6,51 +6,50 @@
 
 Read the [install guide](https://github.com/jeypnet/KG5ZZB-BARA-RT-950-Pro#install) first. **Back up your radio, and keep Radtel's original firmware file as your way back.**
 
+### Thanks
+This one's built from your reports and ideas. Big thanks to:
+- **AA5KD** for asking how to set up SSB, which turned into Easier SSB.
+- **EA7KRS** for the key-bar labels that now sit right over their keys and the knob that turns the stock way (with a photo).
+- **SP1ZS** for the APRS profiles and APRS map idea, via the BARA wish list.
+
+And thanks to everyone in the Radtel 950 Pro Group and APRS Users who tried BARA and sent ideas: Herbert Davis, Robert Cash, Charlie Bones, Eric Apple, Tom C White, Chris Zollars, Lee, David Colburn and Alex Riggs.
+
 ### Downloads
-- **Mac with Apple silicon** (M1 and newer), signed and notarized: `BARA-App-1.7.7-beta-Mac.zip`
-- **Mac with Intel**, signed and notarized: `BARA-App-1.7.7-beta-Mac-Intel.zip`
-- **Windows 10/11** (64-bit): `BARA-App-1.7.7-beta-Windows.zip`. Windows may show a SmartScreen warning; choose **More info → Run anyway**.
-- **Linux** (64-bit x86, Ubuntu 22.04 / Mint 21 / Debian 12 / Fedora 36 or newer): `BARA-App-1.7.7-beta-Linux-x86_64.tar.gz`. Unpack it and run `./bara-app`; read `README-LINUX.txt` inside for the one-time serial port setup.
-- **Radio firmware 1.6.28**, one file per radio language. Install it from BARA App's **Firmware** tab:
-  - English: `rt950-bara-1.6.28-en.btf`
-  - Español (with English too, in MENU › Setting › Language): `rt950-bara-1.6.28-es.btf`
-  - 中文: `rt950-bara-1.6.28-zh.btf`
-  - 日本語: `rt950-bara-1.6.28-ja.btf`
+- **Mac with Apple silicon** (M1 and newer), signed and notarized: `BARA-App-1.7.9-beta-Mac.zip`
+- **Mac with Intel**, signed and notarized: `BARA-App-1.7.9-beta-Mac-Intel.zip`
+- **Windows 10/11** (64-bit): `BARA-App-1.7.9-beta-Windows.zip`. Windows may show a SmartScreen warning; choose **More info → Run anyway**.
+- **Linux** (64-bit x86, Ubuntu 22.04 / Mint 21 / Debian 12 / Fedora 36 or newer): `BARA-App-1.7.9-beta-Linux-x86_64.tar.gz`. Unpack it and run `./bara-app`; read `README-LINUX.txt` inside for the one-time serial port setup.
+- **Radio firmware 1.6.31**, one file per radio language. Install it from BARA App's **Firmware** tab:
+  - English: `rt950-bara-1.6.31-en.btf`
+  - Español (with English too, in MENU › Setting › Language): `rt950-bara-1.6.31-es.btf`
+  - 中文: `rt950-bara-1.6.31-zh.btf`
+  - 日本語: `rt950-bara-1.6.31-ja.btf`
 - **Checksums:** `SHA256SUMS.txt`
 
-### New in BARA App 1.7.7
-- **Quit works cleanly on the Mac.** Before, the app released the radio and then crashed while closing. Any way of closing (Quit, the close button, ⌘Q) releases the radio first.
-- **A simpler Firmware tab:** three steps (1 Back up your radio, 2 Save a recovery file, 3 Install), with the safety notes folded under "How BARA protects your radio".
-- **Memories:** you can turn TX on for a channel, and **Allow TX on all channels** turns it on for every channel inside the radio's TX range.
+### New: APRS profiles (firmware 1.6.31)
+- Four ready-made setups: **Base, Car, Hike and Bike**. Each keeps its own SSID, symbol, path, beacon mode and interval, message and Mic-E status.
+- Switch in one step: **MENU › APRS › Profile**, or on the TNC screen hold **\***, then MENU on the profile name. The TNC screen always shows which profile is on.
+- **MENU › APRS › Beacon Setup** edits the profile that's on, and now has **Stations Symbol**, **MIC-E Type**, **Message** and **Profile Name**.
+- Your callsign, APRS frequency, TX switch and digipeater stay the same in every profile. Switching never turns APRS transmit on.
+- Your current APRS setup becomes the **Base** profile, exactly as it was.
 
-### New in firmware 1.6.28
-- **PTT transmits from any screen**, like Radtel's own firmware: the radio closes what is open, goes back to your channel and talks on the same press.
-- **TX power like the stock radio:** each channel transmits at its own power; the VFO starts at High.
-- **Lower side key:** tap to change TX power Low → Mid → High (saved to the channel); hold for FM Radio. Upper side key: hold for Monitor. Both can be changed in MENU › User Key.
-- Channels saved from the VFO allow TX.
-- Outside the radio's TX range the screen says so plainly, e.g. "TX not allowed on 118.000 MHz".
+### New: APRS map
+- **On the radio:** **MENU › APRS › Map**, or **V/M** on the heard list. You're in the middle, north is up, and two range rings scale themselves in your own units (mi, km or nm). Walk through the stations with UP/DOWN or the knob, MENU opens a station. It needs a GPS fix for your position.
+- **In BARA App:** a new **Map** tab next to Chat. It works with no internet as a radar view. When you're online, tick **Street map** to see OpenStreetMap underneath (© OpenStreetMap contributors). Click a station for distance, bearing, path, comment and last packet, then **Message** to open it in Chat. Set your own position once with **Set** (a grid square or lat/lon).
 
-### Firmware 1.6.27
-- **Voice TX is on by default**, over the same frequency coverage as Radtel's own firmware (18–64, 137–175, 200–275 and 350–550 MHz). A radio upgraded from an older BARA comes up with Voice TX on once; after that your own choice in MENU › Radio › Voice TX is kept.
-- **The radio's screen in your language:** English, Español, 中文 or 日本語, one firmware file each. Frequencies, callsigns, units and mode names stay as they are.
-- Power never goes above the radio's factory level. APRS beacons stay off until you set them up.
+### Keys that match the radio (firmware 1.6.31)
+- Each label in the key bar now sits right over its key: the MENU action on the left, Back / Cancel on the right, A/B/C and V/M in the middle.
+- Turning the knob clockwise steps up, like Radtel's own firmware.
+- On standby the label over EXIT says **Scan**: hold EXIT to search for a nearby carrier.
 
-### BARA App 1.7.6
-- **Four languages:** English, Español, 日本語 and 中文. Pick one in the top bar; BARA App starts in your computer's language.
-- **Model check:** before every install you confirm that your radio is a Radtel RT-950 Pro. Without that tick nothing is sent.
-- **Getting Radtel's original file is easier:** the Firmware tab has a **Get the stock file from Radtel** button (it opens Radtel's own download page) and three short steps.
-- **"Why BARA asks for this"** on the Firmware tab explains each protection in plain words:
-  - the radio's program can't be copied off the radio, so Radtel's own file is the only way back;
-  - BARA can't include Radtel's file, so you download it from Radtel;
-  - every file is checked before it is sent;
-  - a backup saves channels, settings and calibration, not the firmware;
-  - BARA never writes over the calibration or the radio's start-up program;
-  - if an install stops halfway, the radio waits in update mode and you can install again.
+### Your language, everywhere
+- More of the radio's screens and BARA App now show in Español, 中文 and 日本語, including the TNC counters, the FT8 tab and the dates in Chat.
 
-### Everything else in this beta
-- **Analyzer:** live spectrum and waterfall per band; click a signal to listen on the radio's speaker; **Seek and Scan** inside each band; bandwidth presets (FM voice wide or narrow, Airband AM, CB AM, Data/APRS, or Auto); waterfall Floor and Strength.
-- **FM broadcast** plays on the radio's own FM Radio receiver. Buttons open the radio's **AM Radio** and **HF** screens.
-- **Chat** (APRS messages), **FT8** (decodes from the radio and the computer), and **Memories** (channels and zone names).
-- **Firmware tab:** back up the radio, install BARA or go back to Radtel's software, and check for updates.
+### Good to know
+- Going back to 1.6.30 or older after using 1.6.31 brings back your previous saved settings or the defaults. Channels and calibration are not touched.
+
+### Earlier releases
+- **Easier SSB** (firmware 1.6.29, BARA App 1.7.8): BARA App sets up SSB for you from your saved Radtel file. Then open **Bands › HF / SSB**.
+- **PTT from any screen**, TX power like the stock radio, Voice TX on by default over Radtel's own coverage, the radio in four languages, and BARA App's Analyzer, Chat, FT8, Memories and Firmware tabs. See the [1.7.8 release](https://github.com/jeypnet/KG5ZZB-BARA-RT-950-Pro/releases/tag/v1.7.8-beta) for details.
 
 BARA is created by Juan Pablo Pacheco, KG5ZZB.

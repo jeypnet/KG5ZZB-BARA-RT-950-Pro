@@ -16,11 +16,11 @@ Get the files from the [latest release](../../releases/latest):
 
 | File | What it is |
 |---|---|
-| `BARA-App-1.7.7-beta-Mac.zip` | BARA App for Macs with Apple silicon (M1 and newer). Signed and notarized by Apple. |
-| `BARA-App-1.7.7-beta-Mac-Intel.zip` | BARA App for Macs with an Intel processor. Signed and notarized by Apple. |
-| `BARA-App-1.7.7-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
-| `BARA-App-1.7.7-beta-Linux-x86_64.tar.gz` | BARA App for 64-bit Linux (Ubuntu 22.04 / Mint 21 / Debian 12 / Fedora 36 or newer). See `README-LINUX.txt` inside. |
-| `rt950-bara-1.6.28-en.btf`, `-es`, `-zh`, `-ja` | BARA firmware 1.6.28 for the radio, one file per screen language (English, Español, 中文, 日本語). Voice TX is on, over Radtel's own frequency coverage. |
+| `BARA-App-1.7.9-beta-Mac.zip` | BARA App for Macs with Apple silicon (M1 and newer). Signed and notarized by Apple. |
+| `BARA-App-1.7.9-beta-Mac-Intel.zip` | BARA App for Macs with an Intel processor. Signed and notarized by Apple. |
+| `BARA-App-1.7.9-beta-Windows.zip` | BARA App for Windows 10/11 (64-bit). |
+| `BARA-App-1.7.9-beta-Linux-x86_64.tar.gz` | BARA App for 64-bit Linux (Ubuntu 22.04 / Mint 21 / Debian 12 / Fedora 36 or newer). See `README-LINUX.txt` inside. |
+| `rt950-bara-1.6.31-en.btf`, `-es`, `-zh`, `-ja` | BARA firmware 1.6.31 for the radio, one file per screen language (English, Español, 中文, 日本語). Voice TX is on, over Radtel's own frequency coverage. |
 | `SHA256SUMS.txt` | Checksums for all files. |
 
 ## What BARA App does
@@ -63,7 +63,7 @@ Why BARA asks for it: the radio's program can't be copied off the radio over the
 2. Connect the radio's USB programming cable and turn the radio on.
 3. Open BARA App and go to the **Firmware** tab. In step **1**, click **Back up my radio**. This saves your radio's calibration, settings, channels and zone names to your computer. Nothing on the radio is changed.
 4. In step **2**, click **Choose Radtel file** and pick the Radtel `.BTF` file.
-5. In step **3**, click **Install BARA**, choose the BARA file for your language (for example `rt950-bara-1.6.28-en.btf`), check the name and version, tick **My radio is a Radtel RT-950 Pro**, then click **Install on the radio**.
+5. In step **3**, click **Install BARA**, choose the BARA file for your language (for example `rt950-bara-1.6.31-en.btf`), check the name and version, tick **My radio is a Radtel RT-950 Pro**, then click **Install on the radio**.
    - Don't unplug the cable or switch the radio off while it installs.
    - If the install is interrupted, the radio stays in update mode and you can simply install again.
 6. To go back to Radtel's software at any time, install the Radtel file the same way.
